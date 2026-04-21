@@ -3,7 +3,7 @@ name: "slack"
 displayName: "Slack Integration"
 description: "Interact with Slack workspaces from Kiro - list channels, post messages, reply to threads, add reactions, browse channel history, and look up user profiles."
 keywords: ["slack", "messaging", "channels", "chat", "team", "communication", "workspace", "notifications"]
-author: "Community"
+author: "Dawid Perkowski"
 ---
 
 # Onboarding
@@ -361,6 +361,8 @@ const profile = usePower("slack", "slack", "slack_get_user_profile", {
 ---
 
 **Package:** `@modelcontextprotocol/server-slack`
-**Source:** Model Context Protocol (Anthropic)
+**Author:** Dawid Perkowski
 **License:** MIT
 **Connection:** Local stdio via npx
+
+> **Disclaimer:** This is a community-built Kiro Power and is not officially affiliated with or endorsed by Slack Technologies, Inc.

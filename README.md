@@ -1,6 +1,17 @@
 # Kiro Power: Slack Integration
 
-A [Kiro Power](https://kiro.dev/docs/powers/) that connects your Kiro agent to Slack workspaces via the official [Slack MCP Server](https://www.npmjs.com/package/@modelcontextprotocol/server-slack).
+<p align="center">
+  <img src="https://a.slack-edge.com/80588/marketing/img/icons/icon_slack_hash_colored.png" alt="Slack Logo" width="120" />
+</p>
+
+<p align="center">
+  <strong>Community-built Kiro Power by Dawid Perkowski</strong><br/>
+  <em>This is an unofficial community project and is not affiliated with or endorsed by Slack Technologies, Inc.</em>
+</p>
+
+---
+
+A [Kiro Power](https://kiro.dev/docs/powers/) that connects your Kiro agent to Slack workspaces via the [Slack MCP Server](https://www.npmjs.com/package/@modelcontextprotocol/server-slack).
 
 ## Capabilities
 
@@ -46,6 +57,12 @@ The power needs these environment variables:
 │   └── steering.md       # Detailed usage guide, workflows, and troubleshooting
 └── README.md             # This file
 ```
+
+## Author
+
+Created by **Dawid Perkowski**.
+
+This is a community-built power and is not officially affiliated with or endorsed by Slack Technologies, Inc. Slack is a registered trademark of Slack Technologies, Inc.
 
 ## License
 
