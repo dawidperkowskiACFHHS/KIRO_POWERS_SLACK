@@ -4,9 +4,11 @@
       "command": "npx",
       "args": ["-y", "@modelcontextprotocol/server-slack"],
       "env": {
-        "SLACK_BOT_TOKEN": "SLACK_BOT_TOKEN_ENV_VAR",
-        "SLACK_TEAM_ID": "SLACK_TEAM_ID_ENV_VAR"
-      }
+        "SLACK_BOT_TOKEN": "${SLACK_BOT_TOKEN}",
+        "SLACK_TEAM_ID": "${SLACK_TEAM_ID}"
+      },
+      "disabled": false,
+      "autoApprove": []
     }
   }
 }
